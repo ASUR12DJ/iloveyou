@@ -1,0 +1,81 @@
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(180deg,#ffdce8,#ff77aa 60%,#7a154f);
+color:white;
+overflow-x:hidden;
+}
+
+.apology-card{
+max-width:900px;
+margin:30px auto;
+padding:40px;
+border-radius:30px;
+background:rgba(255,255,255,.55);
+backdrop-filter:blur(12px);
+color:#3d1730;
+text-align:center;
+box-shadow:0 10px 40px rgba(0,0,0,.15);
+}
+
+.apology-card h1{
+font-size:64px;
+margin-bottom:20px;
+}
+
+.apology-card p{
+font-size:22px;
+line-height:1.8;
+}
+
+button{
+padding:20px 40px;
+border:none;
+border-radius:40px;
+font-size:28px;
+cursor:pointer;
+background:linear-gradient(90deg,#ff5f9d,#ff8db8);
+color:white;
+}
+
+.hidden{display:none;}
+
+#playerPage{
+min-height:100vh;
+padding:80px 20px;
+text-align:center;
+}
+
+#playerPage h2{
+font-size:56px;
+}
+
+#lyricsContainer{
+max-width:900px;
+margin:60px auto;
+}
+
+.lyric{
+font-size:54px;
+font-weight:700;
+opacity:.25;
+margin:28px 0;
+transition:.4s;
+}
+
+.active{
+opacity:1;
+color:white;
+transform:scale(1.05);
+}
+
+.bg-hearts::before{
+content:"💖 💕 💗 💘 💝 ✨ 🌸 💞";
+position:fixed;
+font-size:40px;
+width:100%;
+top:10px;
+left:0;
+opacity:.4;
+}
